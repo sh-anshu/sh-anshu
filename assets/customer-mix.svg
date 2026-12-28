@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="316" viewBox="0 0 1040 316" role="img" aria-labelledby="title desc">
+  <title id="title">One in five buyers drove two-thirds of sales</title>
+  <desc id="desc">Among 5,878 customers in the filtered Online Retail II dataset, the 1,257 Champions accounted for 21.4% of customers and 67.5% of gross sales. The gray remainder represents all eight other segments. Both bars run from zero to 100 percent.</desc>
+  <!-- Adapted from D. Chen, Online Retail II, UCI, CC BY 4.0. https://doi.org/10.24432/C5CG6D
+       Calculated from https://github.com/sh-anshu/ecommerce-rfm-analysis/blob/main/results/segments.csv -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.8">
+      <stop stop-color="#10293c"/><stop offset="1" stop-color="#0a1c2d"/>
+    </linearGradient>
+    <linearGradient id="mint"><stop stop-color="#38c5b0"/><stop offset="1" stop-color="#65ebbe"/></linearGradient>
+  </defs>
+  <rect width="1040" height="316" rx="20" fill="url(#bg)"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <path stroke="#65ebbe" stroke-width="6" stroke-linecap="round" d="M47 47v-5m11 5V36m11 11V29"/>
+    <text x="88" y="46" fill="#7df3cf" font-size="20" font-weight="700" letter-spacing="2.2">ONLINE RETAIL II</text>
+    <text x="996" y="46" fill="#c6d5e4" font-size="21" text-anchor="end">5,878 customers &#160; · &#160; £17.37M gross sales</text>
+    <text x="42" y="105" fill="#f5fafd" font-size="42" font-weight="700" letter-spacing="-1.2">One in five buyers drove two-thirds of sales</text>
+    <g fill="#ebf2fa" font-size="26" font-weight="500">
+      <text x="44" y="166">Customers</text>
+      <text x="44" y="223">Gross sales</text>
+    </g>
+    <g fill="#455f74">
+      <rect x="222" y="143" width="636" height="26" rx="5"/>
+      <rect x="222" y="200" width="636" height="26" rx="5"/>
+    </g>
+    <g fill="url(#mint)">
+      <rect x="222" y="143" width="136.007" height="26" rx="5"/>
+      <rect x="222" y="200" width="429.580" height="26" rx="5"/>
+    </g>
+    <g text-anchor="end" fill="#7df3cf" font-size="33" font-weight="700">
+      <text x="996" y="167">21.4%</text>
+      <text x="996" y="224">67.5%</text>
+    </g>
+    <rect x="45" y="266" width="17" height="17" rx="4" fill="#65ebbe"/>
+    <rect x="247" y="266" width="17" height="17" rx="4" fill="#455f74"/>
+    <g fill="#d0deeb" font-size="22">
+      <text x="76" y="282">Champions</text>
+      <text x="278" y="282">Other eight segments</text>
+      <text x="996" y="282" text-anchor="end" fill="#b4c7d9">Dec 2009 – Dec 2011</text>
+    </g>
+  </g>
+</svg>
